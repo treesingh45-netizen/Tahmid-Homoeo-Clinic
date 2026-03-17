@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- SEO Meta -->
+  <meta name="description" content="Tahmid Homoeo Clinic & Store – Professional homeopathic treatment in Karachi. Dr. Shamsher Ahmed & Dr. Samina Ahmed. Natural healing for sinus, allergies, chronic conditions. Book appointment.">
+  <meta name="keywords" content="Homeopathic clinic Karachi, sinusitis treatment, Weber & Weber Germany, homeopathy doctors Gulistan-e-Johar">
+  <meta name="author" content="Tahmid Homoeo Clinic">
+  <title>Tahmid Homoeo Clinic & Store | Natural Healing</title>
+  <!-- Fonts: Inter + optional Playfair Display for headings (template-like) -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-color: #ffffff;
+      color: #1e2e1e;
+      line-height: 1.5;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    /* refined green palette – keeping soft & dark greens */
+    :root {
+      --soft-bg: #f6fbf6;
+      --light-green: #e0f0e0;
+      --dark-green: #1b4b1b;
+      --accent-green: #2d6e2d;
+      --text-dark: #1a331a;
+      --text-muted: #3d553d;
+      --border-light: #d0e2d0;
+      --card-shadow: 0 12px 30px -10px rgba(0,40,0,0.1);
+      --btn-shadow: 0 8px 18px -6px rgba(27,75,27,0.2);
+    }
+
+    .container {
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 24px;
+    }
+
+    section {
+      padding: 80px 0;
+    }
+
+    h1, h2, h3 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      color: var(--dark-green);
+      letter-spacing: -0.02em;
+    }
+
+    h1 {
+      font-size: 3.8rem;
+      line-height: 1.1;
+      font-weight: 700;
+    }
+
+    h2 {
+      font-size: 2.8rem;
+      margin-bottom: 20px;
+      font-weight: 600;
+    }
+
+    h2:after {
+      content: '';
+      display: block;
+      width: 70px;
+      height: 3px;
+      background: var(--accent-green);
+      margin-top: 12px;
+      border-radius: 2px;
+    }
+
+    .text-center h2:after {
+      margin-left: auto;
+      margin-right: auto;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--dark-green);
+      color: white;
+      padding: 14px 38px;
+      border-radius: 50px;
+      text-decoration: none;
+      font-weight: 500;
+      font-size: 1rem;
+      border: none;
+      cursor: pointer;
+      transition: background 0.2s ease, transform 0.1s;
+      box-shadow: var(--btn-shadow);
+      letter-spacing: 0.3px;
+    }
+    .btn:hover {
+      background: #0f3e0f;
+      transform: scale(1.02);
+    }
+    .btn-outline {
+      background: transparent;
+      border: 2px solid var(--dark-green);
+      color: var(--dark-green);
+      box-shadow: none;
+    }
+    .btn-outline:hover {
+      background: var(--dark-green);
+      color: white;
+    }
+
+    /* Hero – clean, with background image overlay (from unsplash medical) */
+    .hero {
+      background: linear-gradient(100deg, rgba(235, 248, 235, 0.95) 30%, rgba(215, 235, 215, 0.9) 70%), 
+                  url('https://images.unsplash.com/photo-1584515933487-779824d29309?w=1200&auto=format&fit=crop') center/cover no-repeat;
+      padding: 100px 0 120px;
+    }
+    .hero-content {
+      max-width: 650px;
+    }
+    .hero .clinic-name {
+      display: flex;
+      align-items: center;
+      gap: 15px;
+      margin-bottom: 24px;
+    }
+    .hero .clinic-name img {
+      height: 70px;
+      width: auto;
+      filter: drop-shadow(0 3px 6px rgba(0,30,0,0.2));
+    }
+    .hero .clinic-name span {
+      font-size: 1.8rem;
+      font-weight: 600;
+      color: var(--dark-green);
+      font-family: 'Playfair Display', serif;
+    }
+    .hero h1 {
+      margin-bottom: 20px;
+    }
+    .hero p {
+      font-size: 1.3rem;
+      color: #1d401d;
+      margin-bottom: 32px;
+      max-width: 550px;
+    }
+    .hero-buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    /* Cards for doctors / services */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 32px;
+      margin-top: 40px;
+    }
+    .doctor-card, .service-card {
+      background: white;
+      border-radius: 28px;
+      padding: 36px 28px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--border-light);
+      transition: all 0.25s;
+    }
+    .doctor-card:hover, .service-card:hover {
+      border-color: var(--accent-green);
+      box-shadow: 0 18px 36px -12px rgba(27,75,27,0.15);
+    }
+    .doctor-card h3 {
+      font-size: 1.9rem;
+      margin-bottom: 6px;
+    }
+    .doctor-card .title {
+      color: var(--accent-green);
+      font-weight: 500;
+      margin-bottom: 20px;
+      display: block;
+      font-size: 1.1rem;
+    }
+    .doctor-card p {
+      color: var(--text-muted);
+    }
+
+    /* service card with number style (like template) */
+    .service-card {
+      counter-increment: service-counter;
+      position: relative;
+      padding-left: 80px;
+    }
+    .service-card:before {
+      content: "0" counter(service-counter);
+      position: absolute;
+      left: 28px;
+      top: 36px;
+      font-size: 2.2rem;
+      font-weight: 600;
+      color: var(--accent-green);
+      opacity: 0.3;
+      font-family: 'Playfair Display', serif;
+    }
+    .service-card i {
+      font-size: 2.2rem;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+      display: inline-block;
+    }
+    .service-card h4 {
+      font-size: 1.6rem;
+      margin-bottom: 12px;
+      font-weight: 600;
+    }
+    .service-card p {
+      color: var(--text-muted);
+    }
+
+    /* Featured medicine card */
+    .medicine-card {
+      background: var(--light-green);
+      border-radius: 28px;
+      padding: 48px 40px;
+      border-left: 8px solid var(--dark-green);
+      box-shadow: var(--card-shadow);
+    }
+    .medicine-card h3 {
+      font-size: 2.4rem;
+      margin-bottom: 8px;
+    }
+    .medicine-card .sub {
+      font-size: 1.3rem;
+      color: var(--dark-green);
+      font-weight: 500;
+      margin-bottom: 24px;
+    }
+    .medicine-card ul {
+      list-style: none;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 16px 32px;
+      margin: 30px 0;
+    }
+    .medicine-card li {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      font-size: 1.1rem;
+    }
+    .medicine-card li i {
+      color: var(--accent-green);
+      font-size: 1.4rem;
+    }
+
+    /* timings – clean table-like */
+    .timing-wrapper {
+      background: white;
+      border-radius: 28px;
+      padding: 40px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--border-light);
+      max-width: 700px;
+    }
+    .timing-row {
+      display: flex;
+      border-bottom: 1px dashed var(--border-light);
+      padding: 18px 0;
+    }
+    .timing-row:last-child {
+      border-bottom: none;
+    }
+    .timing-day {
+      width: 160px;
+      font-weight: 600;
+      color: var(--dark-green);
+      font-size: 1.2rem;
+    }
+    .timing-slot {
+      flex: 1;
+      display: flex;
+      gap: 30px;
+    }
+    .timing-slot span {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .closed {
+      color: #a56464;
+      font-style: italic;
+    }
+
+    /* why choose us / features (like template) */
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+    }
+    .feature-item {
+      background: white;
+      padding: 32px 24px;
+      border-radius: 24px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--border-light);
+      text-align: center;
+    }
+    .feature-item i {
+      font-size: 2.8rem;
+      color: var(--dark-green);
+      margin-bottom: 20px;
+    }
+    .feature-item h4 {
+      font-size: 1.5rem;
+      margin-bottom: 12px;
+    }
+    .feature-item p {
+      color: var(--text-muted);
+    }
+
+    /* testimonial */
+    .testimonial-card {
+      background: white;
+      border-radius: 32px;
+      padding: 48px 40px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--border-light);
+      margin-top: 30px;
+    }
+    .testimonial-card i {
+      font-size: 3rem;
+      color: var(--light-green);
+      margin-bottom: 16px;
+    }
+    .testimonial-card p {
+      font-size: 1.3rem;
+      color: var(--text-dark);
+      margin-bottom: 24px;
+      line-height: 1.6;
+    }
+    .testimonial-author {
+      font-weight: 600;
+      color: var(--dark-green);
+    }
+
+    /* appointment form (two columns) */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 40px;
+      background: white;
+      border-radius: 36px;
+      padding: 48px;
+      box-shadow: var(--card-shadow);
+      border: 1px solid var(--border-light);
+    }
+    .form-group {
+      margin-bottom: 24px;
+    }
+    .form-group label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 500;
+      color: var(--dark-green);
+    }
+    .form-group input, .form-group select, .form-group textarea {
+      width: 100%;
+      padding: 14px 20px;
+      border: 1.5px solid #d4e6d4;
+      border-radius: 40px;
+      font-family: 'Inter', sans-serif;
+      font-size: 1rem;
+      background: #f9fff9;
+    }
+    .form-group input:focus, .form-group select:focus, .form-group textarea:focus {
+      outline: none;
+      border-color: var(--accent-green);
+      box-shadow: 0 0 0 4px rgba(45,110,45,0.1);
+    }
+    .form-group textarea {
+      border-radius: 24px;
+      resize: vertical;
+    }
+    .contact-details {
+      background: var(--soft-bg);
+      padding: 32px;
+      border-radius: 28px;
+    }
+    .contact-details h3 {
+      font-size: 1.8rem;
+      margin-bottom: 28px;
+    }
+    .contact-details p {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 24px;
+      font-size: 1.1rem;
+    }
+    .contact-details i {
+      font-size: 1.8rem;
+      color: var(--dark-green);
+      width: 40px;
+    }
+
+    /* map */
+    .map-container {
+      border-radius: 28px;
+      overflow: hidden;
+      height: 380px;
+      box-shadow: var(--card-shadow);
+    }
+
+    /* footer */
+    footer {
+      background: #dae8da;
+      padding: 60px 0 30px;
+      color: #1f3a1f;
+    }
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 40px;
+      margin-bottom: 40px;
+    }
+    .footer-col h3 {
+      font-size: 1.6rem;
+      margin-bottom: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .footer-col h3 img {
+      height: 40px;
+    }
+    .footer-col p {
+      margin: 16px 0;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+    }
+    .quick-links a {
+      display: block;
+      color: #1f3a1f;
+      text-decoration: none;
+      margin: 12px 0;
+    }
+    .copyright {
+      text-align: center;
+      padding-top: 30px;
+      border-top: 1px solid #bcd2bc;
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.8rem; }
+      h2 { font-size: 2.2rem; }
+      .hero .clinic-name span { font-size: 1.4rem; }
+      .hero .clinic-name img { height: 50px; }
+      .hero-buttons .btn { width: 100%; text-align: center; }
+      .service-card { padding-left: 60px; }
+      .service-card:before { left: 20px; font-size: 1.8rem; }
+      .medicine-card ul { grid-template-columns: 1fr; }
+      .contact-grid { grid-template-columns: 1fr; }
+      .timing-row { flex-direction: column; }
+      .timing-slot { flex-wrap: wrap; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Hero Section with tree logo -->
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="clinic-name">
+        <img src="https://static.vecteezy.com/system/resources/previews/002/724/520/original/tree-logo-free-vector.jpg" alt="Tahmid Homoeo Clinic tree logo" onerror="this.onerror=null; this.src='https://img.icons8.com/ios-filled/100/1b4b1b/tree.png';">
+        <span>Tahmid Homoeo Clinic & Store</span>
+      </div>
+      <h1>Natural Healing Through Homeopathy</h1>
+      <p>Protect your health from chronic diseases, allergies, and conditions with personalized care.</p>
+      <div class="hero-buttons">
+        <a href="#appointment" class="btn"><i class="fas fa-calendar-check"></i> Book Appointment</a>
+        <a href="tel:+923312366341" class="btn btn-outline"><i class="fas fa-phone-alt"></i> Call Now</a>
+        <a href="https://wa.me/923312366341" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section (template style intro) -->
+  <section class="about">
+    <div class="container">
+      <h2>About the Clinic</h2>
+      <p style="font-size: 1.3rem; max-width: 800px; color: #2b462b;">Tahmid Homoeo Clinic & Store provides professional homeopathic treatment with years of experience in natural medicine. Our mission is to provide safe, effective, and natural healing solutions for patients of all ages. Our experienced doctors focus on treating the root cause of disease rather than just symptoms.</p>
+    </div>
+  </section>
+
+  <!-- Doctors (like service cards but profiles) -->
+  <section style="background-color: var(--soft-bg);">
+    <div class="container">
+      <h2 class="text-center">Our Specialists</h2>
+      <div class="card-grid">
+        <div class="doctor-card">
+          <h3>Dr. Shamsher Ahmed</h3>
+          <span class="title">Senior Homeopathic Practitioner</span>
+          <p>With over 18 years of clinical experience, Dr. Shamsher specializes in chronic disorders, sinusitis, and autoimmune conditions. He is known for his gentle approach and deep knowledge of classical homeopathy.</p>
+        </div>
+        <div class="doctor-card">
+          <h3>Dr. Samina Ahmed</h3>
+          <span class="title">Homeopathic Specialist</span>
+          <p>Dr. Samina focuses on pediatric care, skin ailments, and respiratory allergies. She combines traditional homeopathy with modern holistic insights, ensuring compassionate care for families.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Featured Medicine (highlight) -->
+  <section>
+    <div class="container">
+      <h2>Featured German Medicine</h2>
+      <div class="medicine-card">
+        <h3>Weber & Weber Germany – W&W 64</h3>
+        <div class="sub">Professional homeopathic complex</div>
+        <p><strong>W&W 64</strong> is an effective homeopathic medicine commonly used for:</p>
+        <ul>
+          <li><i class="fas fa-check-circle"></i> Nasal blockage & sinus pressure</li>
+          <li><i class="fas fa-check-circle"></i> Sinusitis (acute & chronic)</li>
+          <li><i class="fas fa-check-circle"></i> Allergic rhinitis & hay fever</li>
+          <li><i class="fas fa-check-circle"></i> Breathing difficulties</li>
+        </ul>
+        <p>Safe, non-drowsy, and suitable for all ages – available at our store.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services (numbered style like template) -->
+  <section style="background-color: #f5fcf5;">
+    <div class="container">
+      <h2 class="text-center">Our Services</h2>
+      <div class="card-grid" style="counter-reset: service-counter;">
+        <div class="service-card"><i class="fas fa-head-side-cough"></i><h4>Sinusitis Treatment</h4><p>Comprehensive care for sinus and nasal issues.</p></div>
+        <div class="service-card"><i class="fas fa-nose"></i><h4>Nasal Blockage</h4><p>Relief from chronic nasal congestion.</p></div>
+        <div class="service-card"><i class="fas fa-allergies"></i><h4>Allergy Treatment</h4><p>Personalized plans for respiratory & skin allergies.</p></div>
+        <div class="service-card"><i class="fas fa-stomach"></i><h4>Digestive Disorders</h4><p>Holistic care for stomach and gut health.</p></div>
+        <div class="service-card"><i class="fas fa-skin"></i><h4>Skin Problems</h4><p>Eczema, psoriasis, and dermatitis solutions.</p></div>
+        <div class="service-card"><i class="fas fa-heartbeat"></i><h4>Chronic Disease</h4><p>Long-term support for autoimmune conditions.</p></div>
+        <div class="service-card"><i class="fas fa-user-md"></i><h4>General Consultation</h4><p>Expert advice for all homeopathic needs.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Clinic Timings (clean table) -->
+  <section>
+    <div class="container">
+      <h2>Clinic Timings</h2>
+      <div class="timing-wrapper">
+        <div class="timing-row">
+          <div class="timing-day">Monday – Saturday</div>
+          <div class="timing-slot">
+            <span><i class="fas fa-sun"></i> 11:00 AM – 2:00 PM</span>
+            <span><i class="fas fa-moon"></i> 6:00 PM – 11:00 PM</span>
+          </div>
+        </div>
+        <div class="timing-row">
+          <div class="timing-day">Sunday</div>
+          <div class="timing-slot">
+            <span class="closed"><i class="fas fa-ban"></i> Morning Closed</span>
+            <span><i class="fas fa-moon"></i> 6:00 PM – 11:00 PM</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Choose Us (features like template) -->
+  <section style="background-color: var(--soft-bg);">
+    <div class="container">
+      <h2 class="text-center">Why Choose Us</h2>
+      <div class="features-grid">
+        <div class="feature-item"><i class="fas fa-leaf"></i><h4>Natural Healing</h4><p>We treat the root cause, not just symptoms, using safe homeopathic remedies.</p></div>
+        <div class="feature-item"><i class="fas fa-user-md"></i><h4>Expertise You Can Trust</h4><p>Decades of combined experience in classical homeopathy.</p></div>
+        <div class="feature-item"><i class="fas fa-heart"></i><h4>Patient-Centric Approach</h4><p>Your comfort and individual needs are our priority.</p></div>
+        <div class="feature-item"><i class="fas fa-flask"></i><h4>German Medicine</h4><p>We feature high-quality Weber & Weber Germany formulations.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Testimonial (single, like template) -->
+  <section>
+    <div class="container">
+      <h2 class="text-center">Patient Stories</h2>
+      <div class="testimonial-card">
+        <i class="fas fa-quote-left"></i>
+        <p>"As someone who has always been anxious about treatments, Dr. Samina's gentle approach instantly put me at ease. The quality of care and attention to detail is unmatched. Thanks to their expertise, my chronic sinusitis has improved dramatically."</p>
+        <div class="testimonial-author">— Ayesha Khan, Karachi</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Appointment & Contact (two columns, like template) -->
+  <section id="appointment" style="background-color: #f5fcf5;">
+    <div class="container">
+      <h2 class="text-center">Book Your Appointment</h2>
+      <div class="contact-grid">
+        <div>
+          <form onsubmit="event.preventDefault(); alert('Thank you! We will contact you shortly.');">
+            <div class="form-group">
+              <label>Patient Name *</label>
+              <input type="text" placeholder="Full name" required>
+            </div>
+            <div class="form-group">
+              <label>Phone Number *</label>
+              <input type="tel" placeholder="03xx-xxxxxxx" required>
+            </div>
+            <div class="form-group">
+              <label>Preferred Time</label>
+              <select>
+                <option>Morning (11:00–14:00)</option>
+                <option>Evening (18:00–23:00)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label>Message</label>
+              <textarea rows="3" placeholder="Symptoms or questions..."></textarea>
+            </div>
+            <button type="submit" class="btn" style="width:100%;"><i class="fas fa-paper-plane"></i> Submit Request</button>
+          </form>
+        </div>
+        <div class="contact-details">
+          <h3>Contact Information</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Shop 3, Abdullah Terrace Rd, Block 16 Gulistan-e-Johar, Karachi, 75290</p>
+          <p><i class="fas fa-phone-alt"></i> +92 331 2366341</p>
+          <p><i class="fab fa-whatsapp"></i> +92 331 2366341 (WhatsApp)</p>
+          <p><i class="fas fa-clock"></i> Mon-Sat: 11am–2pm, 6pm–11pm<br>Sun: 6pm–11pm (Morning closed)</p>
+          <div style="margin-top: 30px;">
+            <a href="tel:+923312366341" class="btn btn-outline" style="margin-right:12px;"><i class="fas fa-phone-alt"></i> Call Now</a>
+            <a href="https://wa.me/923312366341" target="_blank" class="btn btn-outline"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Google Map -->
+  <section>
+    <div class="container">
+      <h2>Our Location</h2>
+      <div class="map-container">
+        <iframe src="https://maps.google.com/maps?q=Shop%203%20Abdullah%20Terrace%20Rd%20Block%2016%20Gulistan-e-Johar%20Karachi%20Pakistan&output=embed" allowfullscreen="" loading="lazy" style="width:100%; height:100%; border:0;"></iframe>
+      </div>
+      <p style="margin-top:16px;"><i class="fas fa-map-pin" style="color:var(--dark-green);"></i> W4C8+GG5 Tahmid Homeo Clinic, Gulistan-e-Johar, Karachi</p>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3><img src="https://static.vecteezy.com/system/resources/previews/002/724/520/original/tree-logo-free-vector.jpg" alt="tree" style="height:40px;" onerror="this.style.display='none';"> Tahmid Homoeo Clinic</h3>
+          <p><i class="fas fa-map-marker-alt"></i> Shop 3, Abdullah Terrace Rd, Block 16 Gulistan-e-Johar, Karachi</p>
+          <p><i class="fas fa-phone"></i> +92 331 2366341</p>
+        </div>
+        <div class="footer-col quick-links">
+          <h4>Quick Links</h4>
+          <a href="#">Home</a>
+          <a href="#appointment">Book Appointment</a>
+          <a href="#contact">Contact</a>
+          <a href="#">Doctors</a>
+        </div>
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <p>Mon-Sat: 11am–2pm, 6pm–11pm</p>
+          <p>Sun: 6pm–11pm (Morning closed)</p>
+        </div>
+      </div>
+      <div class="copyright">
+        © 2026 Tahmid Homoeo Clinic & Store. All Rights Reserved.
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
